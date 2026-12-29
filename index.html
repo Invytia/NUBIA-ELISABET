@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mis XV Años - Nubia Elisabet</title>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Pinyon+Script&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Montserrat:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0F203B;--celeste:#A4C8E1;--hielo:#EAF2F9;--plata:#C5CCD6;--texto:#22304a}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Montserrat,sans-serif;background:var(--hielo);color:var(--texto);overflow-x:hidden;text-align:center}
+body:not(.on){overflow:hidden;height:100vh}
+h1,h2,h3{font-weight:400}
+section{position:relative;overflow:hidden;padding:84px 20px}
+.dark{background:radial-gradient(ellipse at 50% 0,#1d3a66,var(--navy) 65%);color:#fff}
+.dark::before,.dark::after{content:"";position:absolute;inset:0;pointer-events:none;background-image:radial-gradient(1.5px 1.5px at 20px 30px,#fff,transparent),radial-gradient(1px 1px at 130px 90px,var(--plata),transparent),radial-gradient(2px 2px at 90px 190px,var(--celeste),transparent);background-size:190px 230px;animation:blink 3s infinite alternate}
+.dark::after{background-position:80px 110px;animation-delay:1.5s}
+section>*{position:relative;z-index:1}
+.script{font-family:'Pinyon Script',cursive;line-height:1.2}
+h2.script{font-size:58px;margin-bottom:14px;color:var(--navy)}
+.dark h2.script,.shine{background:linear-gradient(110deg,#aeb8c6 30%,#fff 45%,var(--celeste) 55%,#aeb8c6 70%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 4s linear infinite;padding:0 8px}
+p,.serif{font-family:'Cormorant Garamond',serif;font-size:21px;line-height:1.55;max-width:560px;margin:8px auto}
+.caps{font-family:Cinzel,serif;font-size:14px;letter-spacing:3px;text-transform:uppercase;line-height:1.7}
+.big{font-family:'Cormorant Garamond',serif;font-size:32px;font-weight:600;line-height:1.3;margin:10px auto}
+.name{font-size:38px;margin:4px 0}
+.line{width:130px;height:1px;margin:22px auto;background:linear-gradient(90deg,transparent,#8fa0b8,transparent)}
+.photo,.foto,.vest{display:block;width:100%;max-width:480px;height:auto;margin:30px auto}
+.btn{display:inline-block;margin:20px 6px 0;padding:16px 28px;border:1px solid var(--plata);border-radius:40px;background:var(--navy);color:#fff;font:500 11px Montserrat,sans-serif;letter-spacing:2px;text-transform:uppercase;text-decoration:none;cursor:pointer;position:relative;overflow:hidden}
+.btn::after{content:"";position:absolute;top:0;left:-60%;width:35%;height:100%;background:linear-gradient(90deg,transparent,#ffffff99,transparent);transform:skewX(-20deg);animation:sweep 3.5s infinite}
+.dark .btn{background:linear-gradient(120deg,#fff,var(--plata),#fff);color:var(--navy)}
+.card{max-width:440px;margin:28px auto;padding:30px 18px;background:#fff;color:var(--texto);border:1px solid var(--plata);border-radius:14px;box-shadow:0 16px 40px #0f203b26}
+[hidden]{display:none!important}
+/* Entradas */
+.r{opacity:0;transform:translateY(45px);filter:blur(8px);transition:1s cubic-bezier(.2,.9,.3,1)}
+.r.z{transform:scale(.7)}.r.iz{transform:translateX(-70px)}.r.de{transform:translateX(70px)}
+.r.in{opacity:1;transform:none;filter:none}
+/* Sobre */
+#env{position:fixed;inset:0;z-index:50;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:30px;transition:opacity 1.2s,visibility 1.2s,transform 1.2s}
+body.on #env{opacity:0;visibility:hidden;transform:scale(1.15)}
+.sobre{width:300px;height:200px;position:relative;cursor:pointer;border:0;background:linear-gradient(#fff,#e4ebf3);box-shadow:0 20px 50px #0008;animation:float 4s ease-in-out infinite}
+.flap{position:absolute;top:0;left:0;width:100%;height:62%;background:linear-gradient(#cbd8e8,var(--celeste));clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:1s}
+.sello{position:absolute;top:96px;left:120px;width:60px;height:60px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff,var(--plata) 55%,#7d8798);color:var(--navy);font:600 17px/60px Cinzel,serif;transition:.5s}
+.open .flap{transform:rotateX(180deg)}.open .sello{opacity:0;transform:scale(2)}
+/* Portada */
+.hero{padding:0 0 60px;color:#fff;background:var(--navy)}
+.hero .bg{display:block;width:100%;max-width:560px;height:auto;margin:auto;-webkit-mask-image:linear-gradient(#000 70%,transparent);mask-image:linear-gradient(#000 70%,transparent)}
+.hero h1,.hero .caps{padding-left:18px;padding-right:18px}
+.hero .bg+.caps{margin-top:-60px;text-shadow:0 1px 8px var(--navy)}
+.hero h1{font-size:clamp(60px,18vw,104px);text-shadow:0 0 24px #0f203b}
+.hero h1 span{display:block}
+/* Calendario y cuenta */
+.grid{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;margin-top:18px}
+.grid i{font-style:normal;aspect-ratio:1;display:grid;place-items:center;font:500 18px 'Cormorant Garamond',serif}
+.grid b{font:500 11px Montserrat,sans-serif;color:#62789a}
+.grid .hoy{background:var(--navy);color:#fff;border-radius:50%;animation:ring 1.8s infinite}
+.count{display:flex;justify-content:center;gap:10px;margin:18px 0}
+.count div{width:72px;padding:14px 0;border:1px solid #c5ccd680;border-radius:40px;background:#ffffff14;font:600 28px Cinzel,serif}
+.count small{display:block;font:400 9px Montserrat,sans-serif;letter-spacing:1px;text-transform:uppercase;color:var(--celeste)}
+/* Itinerario */
+#tl{max-width:420px;margin:30px auto;text-align:left;list-style:none;border-left:1px solid var(--plata)}
+#tl li{position:relative;padding:0 0 26px 24px;font:500 22px/1.3 'Cormorant Garamond',serif}
+#tl li::before{content:"✦";position:absolute;left:-9px;top:0;color:#fff;text-shadow:0 0 10px var(--celeste);animation:blink 1.6s infinite alternate}
+#tl time{display:block;font:400 13px Cinzel,serif;color:var(--celeste);letter-spacing:2px}
+iframe{width:100%;max-width:520px;border:0;border-radius:12px}
+.map{height:260px;margin-top:18px}
+.dots{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:14px auto;max-width:340px}
+.dots i{width:30px;height:30px;border-radius:50%;border:2px solid #fff;box-shadow:0 0 0 1px var(--plata)}
+input,select,textarea{display:block;width:100%;max-width:380px;margin:14px auto;padding:15px;border:1px solid var(--plata);border-radius:10px;background:#fff;font:400 15px Montserrat,sans-serif;color:var(--texto);text-align:center}
+/* Efectos */
+.fx{position:fixed;z-index:60;pointer-events:none;color:var(--c,#fff);text-shadow:0 0 8px var(--celeste),0 0 2px #53698c}
+.sube{bottom:-30px;animation:up linear infinite}
+.burst{animation:burst 1.1s ease-out forwards}
+.fugaz{position:absolute;top:8%;left:100%;width:110px;height:2px;background:linear-gradient(90deg,#fff,transparent);animation:shoot 5s ease-in infinite;z-index:0}
+#mus{position:fixed;right:18px;bottom:22px;z-index:40;width:48px;height:48px;border-radius:50%;border:1px solid var(--plata);background:var(--navy);color:#fff;font-size:18px;cursor:pointer;display:none}
+body.on #mus{display:block}
+@keyframes blink{from{opacity:.25}to{opacity:1}}
+@keyframes shine{to{background-position:-250% 0}}
+@keyframes sweep{60%,100%{left:140%}}
+@keyframes float{50%{translate:0 -10px}}
+@keyframes ring{0%{box-shadow:0 0 0 0 #0f203b80}100%{box-shadow:0 0 0 14px transparent}}
+@keyframes up{10%,85%{opacity:.9}0%,100%{opacity:0}to{transform:translate(30px,-110vh) rotate(360deg)}}
+@keyframes burst{to{transform:translate(var(--x),var(--y)) rotate(300deg) scale(.2);opacity:0}}
+@keyframes shoot{0%{transform:rotate(-25deg) translateX(0)}30%,100%{transform:rotate(-25deg) translateX(-160vw)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.r{opacity:1;transform:none;filter:none}.fx,.fugaz{display:none}}
+</style>
+</head>
+<body>
+<audio id="song" src="assets/song.mp3" loop preload="auto"></audio>
+<button id="mus" aria-label="Pausar o reproducir música">♫</button>
+
+<div id="env" class="dark">
+ <div><div class="caps">Mis XV años</div><h1 class="script shine" style="font-size:64px">Nubia Elisabet</h1></div>
+ <button class="sobre" id="sobre" aria-label="Abrir invitación"><span class="flap"></span><span class="sello">XV</span></button>
+ <div class="caps">Toca para abrir</div>
+</div>
+
+<main>
+<section class="hero">
+ <img class="bg" src="assets/1.jpg" alt="Nubia Elisabet">
+ <div class="caps r">Mis XV años</div>
+ <h1 class="script"><span class="r iz shine">Nubia Elisabet</span><span class="r de shine" style="font-size:.62em">Salas González</span></h1>
+ <div class="caps r z">20 de marzo de 2027</div>
+</section>
+
+<section>
+ <p class="r"><em>Será un placer poder compartir este momento con cada uno de ustedes y lo guardaré en mi memoria siempre.</em></p>
+ <img class="photo r z" src="assets/2.jpg" alt="Nubia Elisabet">
+ <div class="caps r">Con el amor de mis padres</div>
+ <div class="script name r iz">Nancy Nubia González Tabera</div>
+ <div class="r">&amp;</div>
+ <div class="script name r de">Abraham Benigno Salas Tuyub</div>
+ <img class="photo r z" src="assets/3.jpg" alt="Con mi familia">
+ <div class="caps r">Y mis padrinos</div>
+ <div class="script name r iz">Enrique Alonso Abad García</div>
+ <div class="r">&amp;</div>
+ <div class="script name r de">Sarahy Alvarado Landeros</div>
+</section>
+
+<section class="dark">
+ <span class="fugaz"></span>
+ <h2 class="script r">Reserva la fecha</h2>
+ <div class="caps r">Sábado</div>
+ <div class="big r z">20 de Marzo, 2027</div>
+ <div class="card r z"><div class="caps">Marzo 2027</div><div class="grid" id="cal"></div></div>
+ <div class="caps r">Cuenta atrás</div>
+ <div class="count r z" id="count"></div>
+ <a class="btn r" target="_blank" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=XV+A%C3%B1os+de+Nubia+Elisabet&dates=20270320T200000Z/20270321T060000Z&location=Sal%C3%B3n+de+Eventos+Alamos">Agendar evento</a>
+</section>
+
+<section>
+ <h2 class="script r">Ceremonia religiosa</h2>
+ <img class="foto r" src="assets/ceremonia.jpg" alt="Parroquia de San Pedro y San Pablo">
+ <div class="card r iz"><div class="caps">2:00 pm</div><div class="big">Parroquia de San Pedro y San Pablo</div>
+  <iframe class="map" loading="lazy" title="Mapa de la parroquia" src="https://www.google.com/maps?q=19.9514787,-99.5322516&z=17&output=embed"></iframe>
+  <a class="btn" target="_blank" href="https://maps.app.goo.gl/xAi8PpXGKoBGpnaB8?g_st=iw">Abrir en Google Maps</a></div>
+ <h2 class="script r">Recepción</h2>
+ <img class="foto r" src="assets/recepcion.jpg" alt="Salón de Eventos Alamos">
+ <div class="card r de"><div class="caps">3:00 pm</div><div class="big">Salón de Eventos Alamos</div>
+  <iframe class="map" loading="lazy" title="Mapa del salón" src="https://www.google.com/maps?q=19.9349918,-99.5466306&z=16&output=embed"></iframe>
+  <a class="btn" target="_blank" href="https://maps.app.goo.gl/nuyX7GNFmY2T9tke7?g_st=iw">Abrir en Google Maps</a></div>
+</section>
+
+<section style="background:#fff">
+ <h2 class="script r">Hospedaje</h2>
+ <p class="r">Para quienes nos visitan y deseen descansar cerca de la celebración.</p>
+ <div class="line"></div>
+ <div class="big caps r">La Casona Jilotepec</div>
+ <p class="r">Miguel Hidalgo 137, Jilotepec de Molina Enríquez, 54240, Méx.</p>
+ <div class="r"><iframe class="map" loading="lazy" title="Mapa de La Casona" src="https://www.google.com/maps?q=19.9509334,-99.5335998&z=17&output=embed"></iframe></div>
+ <a class="btn r" target="_blank" href="https://www.google.com/maps/search/?api=1&query=La+Casona+Miguel+Hidalgo+137+Jilotepec&query_place_id=ChIJE7Ghzjw20oURyF5iDAA7Wm0">Cómo llegar</a>
+ <a class="btn r" href="tel:+527617342653">Llamar al hotel</a>
+</section>
+
+<section class="dark">
+ <span class="fugaz" style="top:30%;animation-delay:2s"></span>
+ <h2 class="script r">Itinerario</h2>
+ <ul id="tl"></ul>
+ <img class="photo r z" src="assets/4.jpg" alt="Nubia Elisabet">
+</section>
+
+<section>
+ <h2 class="script r">Código de vestimenta</h2>
+ <div class="big caps r z" style="font-size:30px">Formal</div>
+ <p class="r"><b>Damas:</b> vestidos claros y lisos en colores pastel: amarillo, rosa, melón, verde, menta, lila, beige o blanco.</p>
+ <p class="r"><b>Caballeros:</b> traje beige, o pantalón beige y camisa clara lisa en verde, amarillo, lila, menta, rosa o beige. Corbata clara opcional.</p>
+ <div class="dots r z"><i style="background:#fbeea0"></i><i style="background:#f6c6d3"></i><i style="background:#f9bfa0"></i><i style="background:#c5e3b5"></i><i style="background:#b9ecd9"></i><i style="background:#d3c2ea"></i><i style="background:#e6d6bb"></i><i style="background:#fff"></i></div>
+ <p class="r">El color azul está reservado para la quinceañera.</p>
+ <img class="vest r" src="assets/vestimenta.jpg" alt="Guía de vestimenta">
+ <img class="photo r z" src="assets/5.jpg" alt="Nubia Elisabet">
+</section>
+
+<section class="dark">
+ <h2 class="script r">Nuestra playlist</h2>
+ <p class="r">Agrega las canciones que no pueden faltar en la pista.</p>
+ <div class="r z"><iframe height="352" loading="lazy" title="Playlist de Spotify" src="https://open.spotify.com/embed/playlist/6Oo1HFalU0EPfnZWrmapE1?utm_source=generator&si=a24cd4cf920d4845" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe></div>
+ <a class="btn r" target="_blank" href="https://open.spotify.com/playlist/6Oo1HFalU0EPfnZWrmapE1?si=2cb3463f80a7433c&pt=082d5e72c50d48f25d989fe9446e1d7b">Subir canciones</a>
+ <div class="line"></div>
+ <h2 class="script r">Galería en vivo</h2>
+ <p class="r">Comparte las fotos y videos que tomes durante la fiesta en nuestro álbum de Google Drive.</p>
+ <a class="btn r" target="_blank" href="https://drive.google.com/drive/folders/1JiOSYNEhJVwJs4j0Q0It83c_3L2a7ILD?usp=sharing">Subir mis fotos</a>
+</section>
+
+<section>
+ <h2 class="script r">Mesa de regalos</h2>
+ <p class="r">Tu presencia es mi mayor regalo. Si deseas tener un detalle conmigo:</p>
+ <div class="card r iz"><div class="big">Lluvia de sobres</div></div>
+ <div class="card r de"><div class="big">Liverpool</div><a class="btn" target="_blank" href="https://mesaderegalos.liverpool.com.mx/">Ver mesa de regalos</a></div>
+
+ <div id="pase" hidden><h2 class="script r">Tu pase</h2>
+  <div class="card r z" style="border-style:dashed"><div class="caps">Pases asignados</div><div id="num" style="font:600 76px Cinzel,serif;color:var(--navy)"></div><p>Muestra esta pantalla al llegar</p></div></div>
+
+ <h2 class="script r" style="margin-top:50px">Confirma tu asistencia</h2>
+ <div class="r">
+  <input id="nom" placeholder="Tu nombre y apellido">
+  <select id="va"><option value="">¿Nos acompañarás?</option><option value="si">Con gusto asistiré</option><option value="no">No me será posible asistir</option></select>
+  <select id="cuantos" hidden></select>
+  <button class="btn" id="rsvp">Confirmar por WhatsApp</button>
+ </div>
+ <h2 class="script r" style="margin-top:56px">Muro de los deseos</h2>
+ <div class="r">
+  <input id="de" placeholder="De parte de...">
+  <textarea id="msg" rows="3" placeholder="Deja un mensaje para Nubia Elisabet"></textarea>
+  <button class="btn" id="deseo">Enviar mensaje</button>
+ </div>
+ <img class="photo r z" src="assets/6.jpg" alt="Nubia Elisabet">
+ <div class="script name r">Con cariño, Nubia Elisabet</div>
+</section>
+</main>
+<footer class="dark caps" style="position:relative;padding:36px 16px 84px;font-size:10px">Invytia Premium Concierge</footer>
+
+<script>
+const $=id=>document.getElementById(id), WA='525573944248';
+
+[['2:00 pm','Misa'],['3:00 pm','Recepción'],['3:10 pm','Saxofonista'],['5:00 pm','Vals familiar con saxofonista'],['6:00 pm','Cantante versátil'],['6:10 pm','Mañanitas y partida de pastel'],['6:30 pm','Apertura de mesa de dulces'],['7:00 pm','Apertura de Merch Store'],['7:30 pm','Vals principal'],['7:40 pm','Bailes sorpresa'],['8:00 pm','Sonido con DJ en vivo'],['8:30 pm','Batucada con robot en zancos y cabezones'],['9:00 pm','Música para bailar']]
+.forEach(([h,t],i)=>$('tl').innerHTML+=`<li class="r ${i%2?'de':'iz'}"><time>${h}</time>${t}</li>`);
+
+// 1 de marzo de 2027 cae en lunes
+let c=[...'DLMMJVS'].map(d=>`<i><b>${d}</b></i>`).join('')+'<i></i>';
+for(let d=1;d<=31;d++)c+=`<i class="${d==20?'hoy':''}">${d}</i>`;
+$('cal').innerHTML=c;
+
+const meta=new Date('2027-03-20T14:00:00-06:00');
+function tick(){const s=Math.max(0,Math.floor((meta-Date.now())/1000));
+ $('count').innerHTML=[[s/86400,'Días'],[s/3600%24,'Hrs'],[s/60%60,'Min'],[s%60,'Seg']].map(([v,l])=>`<div>${String(Math.floor(v)).padStart(2,'0')}<small>${l}</small></div>`).join('')}
+tick();setInterval(tick,1000);
+
+function chispa(cls,x,y){const e=document.createElement('span');e.className='fx '+cls;e.textContent='✦';e.style.left=x;e.style.top=y;e.style.fontSize=8+Math.random()*14+'px';document.body.append(e);return e}
+for(let i=0;i<12;i++){const e=chispa('sube',Math.random()*100+'vw','auto');e.style.animationDuration=9+Math.random()*9+'s';e.style.animationDelay=Math.random()*9+'s'}
+function estallido(x,y,n){for(let i=0;i<n;i++){const e=chispa('burst',x+'px',y+'px');e.style.setProperty('--x',(Math.random()-.5)*n*9+'px');e.style.setProperty('--y',(Math.random()-.5)*n*11+'px');e.style.setProperty('--c',['#fff','#A4C8E1','#aab4c4'][i%3]);setTimeout(()=>e.remove(),1100)}}
+addEventListener('click',e=>estallido(e.clientX,e.clientY,10));
+
+const song=$('song');
+song.onplay=()=>$('mus').textContent='❚❚';song.onpause=()=>$('mus').textContent='♫';
+$('mus').onclick=()=>song.paused?song.play():song.pause();
+
+$('sobre').onclick=()=>{
+ $('sobre').classList.add('open');song.play().catch(()=>{});
+ estallido(innerWidth/2,innerHeight/2,45);
+ setTimeout(()=>{document.body.classList.add('on');
+  const io=new IntersectionObserver(es=>es.filter(e=>e.isIntersecting).forEach((e,i)=>{e.target.style.transitionDelay=i*.15+'s';e.target.classList.add('in');io.unobserve(e.target)}),{threshold:.15});
+  document.querySelectorAll('.r').forEach(el=>io.observe(el));
+ },1100);
+};
+
+// Pases: ?p=n
+const p=parseInt(new URLSearchParams(location.search).get('p'))||0;
+const max=p>0?p:10;
+if(p>0){$('pase').hidden=false;$('num').textContent=p}
+$('va').onchange=()=>{const s=$('cuantos');s.hidden=$('va').value!='si';
+ s.innerHTML='<option value="">¿Cuántas personas asisten?</option>'+Array.from({length:max},(_,i)=>`<option value="${i+1}">${i+1} persona${i?'s':''}</option>`).join('')};
+
+const enviar=t=>window.open(`https://wa.me/${WA}?text=${encodeURIComponent(t)}`,'_blank');
+$('rsvp').onclick=()=>{const n=$('nom').value.trim(),v=$('va').value,q=$('cuantos').value;
+ if(!n||!v||(v=='si'&&!q))return alert('Completa tu nombre, tu respuesta y el número de personas.');
+ enviar(v=='si'?`¡Hola! Soy ${n}. Confirmo mi asistencia a los XV años de Nubia Elisabet. Seremos ${q} persona(s).`:`¡Hola! Soy ${n}. Lamentablemente no podré asistir a los XV años de Nubia Elisabet. Gracias por la invitación.`)};
+$('deseo').onclick=()=>{const n=$('de').value.trim(),m=$('msg').value.trim();
+ if(!n||!m)return alert('Escribe tu nombre y tu mensaje.');
+ enviar(`Hola Nubia Elisabet, soy ${n}: "${m}"`)};
+</script>
+</body>
+</html>
