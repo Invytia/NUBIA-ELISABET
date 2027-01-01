@@ -4,8 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Mis XV Años - Nubia Elisabet</title>
-<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Pinyon+Script&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Montserrat:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Pinyon+Script&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Playfair+Display&family=Montserrat:wght@400;500&display=swap" rel="stylesheet">
 <style>
+@font-face{font-family:Soria;src:local("Soria"),url("assets/soria.ttf"),url("https://db.onlinewebfonts.com/t/43de924c976a6a3d2e57dfaba600602f.woff2") format("woff2"),url("https://db.onlinewebfonts.com/t/43de924c976a6a3d2e57dfaba600602f.ttf") format("truetype");font-display:swap}
 :root{--navy:#0F203B;--celeste:#A4C8E1;--hielo:#EAF2F9;--plata:#C5CCD6;--texto:#22304a}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
@@ -24,8 +25,9 @@ p,.serif{font-family:'Cormorant Garamond',serif;font-size:21px;line-height:1.55;
 .caps{font-family:Cinzel,serif;font-size:14px;letter-spacing:3px;text-transform:uppercase;line-height:1.7}
 .big{font-family:'Cormorant Garamond',serif;font-size:32px;font-weight:600;line-height:1.3;margin:10px auto}
 .name{font-size:38px;margin:4px 0}
+.padres{font-family:Soria,'Playfair Display',serif;font-size:clamp(25px,7.4vw,34px);line-height:1.3;color:var(--navy);margin:8px 0}
 .line{width:130px;height:1px;margin:22px auto;background:linear-gradient(90deg,transparent,#8fa0b8,transparent)}
-.photo,.foto,.vest{display:block;width:100%;max-width:480px;height:auto;margin:30px auto}
+.photo,.foto{display:block;width:100%;max-width:480px;height:auto;margin:30px auto}
 .btn{display:inline-block;margin:20px 6px 0;padding:16px 28px;border:1px solid var(--plata);border-radius:40px;background:var(--navy);color:#fff;font:500 11px Montserrat,sans-serif;letter-spacing:2px;text-transform:uppercase;text-decoration:none;cursor:pointer;position:relative;overflow:hidden}
 .btn::after{content:"";position:absolute;top:0;left:-60%;width:35%;height:100%;background:linear-gradient(90deg,transparent,#ffffff99,transparent);transform:skewX(-20deg);animation:sweep 3.5s infinite}
 .dark .btn{background:linear-gradient(120deg,#fff,var(--plata),#fff);color:var(--navy)}
@@ -107,14 +109,14 @@ body.on #mus{display:block}
  <p class="r"><em>Será un placer poder compartir este momento con cada uno de ustedes y lo guardaré en mi memoria siempre.</em></p>
  <img class="photo r z" src="assets/2.jpg" alt="Nubia Elisabet">
  <div class="caps r">Con el amor de mis padres</div>
- <div class="script name r iz">Nancy Nubia González Tabera</div>
+ <div class="padres r iz">Nancy Nubia González Tabera</div>
  <div class="r">&amp;</div>
- <div class="script name r de">Abraham Benigno Salas Tuyub</div>
+ <div class="padres r de">Abraham Benigno Salas Tuyub</div>
  <img class="photo r z" src="assets/3.jpg" alt="Con mi familia">
  <div class="caps r">Y mis padrinos</div>
- <div class="script name r iz">Enrique Alonso Abad García</div>
+ <div class="padres r iz">Enrique Alonso Abad García</div>
  <div class="r">&amp;</div>
- <div class="script name r de">Sarahy Alvarado Landeros</div>
+ <div class="padres r de">Sarahy Alvarado Landeros</div>
 </section>
 
 <section class="dark">
@@ -166,7 +168,6 @@ body.on #mus{display:block}
  <p class="r"><b>Caballeros:</b> traje beige, o pantalón beige y camisa clara lisa en verde, amarillo, lila, menta, rosa o beige. Corbata clara opcional.</p>
  <div class="dots r z"><i style="background:#fbeea0"></i><i style="background:#f6c6d3"></i><i style="background:#f9bfa0"></i><i style="background:#c5e3b5"></i><i style="background:#b9ecd9"></i><i style="background:#d3c2ea"></i><i style="background:#e6d6bb"></i><i style="background:#fff"></i></div>
  <p class="r">El color azul está reservado para la quinceañera.</p>
- <img class="vest r" src="assets/vestimenta.jpg" alt="Guía de vestimenta">
  <img class="photo r z" src="assets/5.jpg" alt="Nubia Elisabet">
 </section>
 
@@ -185,7 +186,7 @@ body.on #mus{display:block}
  <h2 class="script r">Mesa de regalos</h2>
  <p class="r">Tu presencia es mi mayor regalo. Si deseas tener un detalle conmigo:</p>
  <div class="card r iz"><div class="big">Lluvia de sobres</div></div>
- <div class="card r de"><div class="big">Liverpool</div><a class="btn" target="_blank" href="https://mesaderegalos.liverpool.com.mx/">Ver mesa de regalos</a></div>
+ <div class="card r de"><div class="big">Liverpool</div><div class="caps">Número de mesa<br>60104270</div><a class="btn" target="_blank" href="https://mesaderegalos.liverpool.com.mx/milistaderegalos/60104270">Ver mesa de regalos</a></div>
 
  <div id="pase" hidden><h2 class="script r">Tu pase</h2>
   <div class="card r z" style="border-style:dashed"><div class="caps">Pases asignados</div><div id="num" style="font:600 76px Cinzel,serif;color:var(--navy)"></div><p>Muestra esta pantalla al llegar</p></div></div>
